@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "911803157535",
+    "firebase_url": "https://nammahomestay-4d4d7-default-rtdb.firebaseio.com",
+    "project_id": "nammahomestay-4d4d7",
+    "storage_bucket": "nammahomestay-4d4d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:911803157535:android:2bf5fb8b0f1fdcbf2cd92a",
+        "android_client_info": {
+          "package_name": "com.example.homestayapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnWRhI6xwWnpRgMY4o9EgNyXMzR0Vl-5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:911803157535:android:471ed46a53dd0b692cd92a",
+        "android_client_info": {
+          "package_name": "com.example.namahomestay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnWRhI6xwWnpRgMY4o9EgNyXMzR0Vl-5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
